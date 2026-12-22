@@ -1,0 +1,25 @@
+{
+  "status": "research leads only; no imports or license admission",
+  "candidates": [
+    {
+      "project": "egglog",
+      "url": "https://github.com/egraphs-good/egglog",
+      "role": "equality saturation"
+    },
+    {
+      "project": "miniKanren",
+      "url": "https://github.com/miniKanren/miniKanren",
+      "role": "relational programming"
+    },
+    {
+      "project": "Souffle",
+      "url": "https://github.com/souffle-lang/souffle",
+      "role": "Datalog"
+    },
+    {
+      "project": "Rosette",
+      "url": "https://github.com/emina/rosette",
+      "role": "solver-aided synthesis"
+    }
+  ]
+}
