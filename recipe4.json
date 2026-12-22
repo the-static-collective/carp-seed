@@ -1,0 +1,38 @@
+[
+  {
+    "op": "DECLARE",
+    "name": "world",
+    "primitives": [
+      "add",
+      "sub",
+      "mul"
+    ]
+  },
+  {
+    "op": "DECLARE",
+    "name": "desired",
+    "primitives": [
+      "add",
+      "mul"
+    ]
+  },
+  {
+    "op": "COMPOSE",
+    "name": "bounded",
+    "left": "world",
+    "right": "desired"
+  },
+  {
+    "op": "SPECIALIZE",
+    "name": "instrument",
+    "policy": "bounded"
+  },
+  {
+    "op": "VERIFY",
+    "source": "instrument"
+  },
+  {
+    "op": "EMIT",
+    "source": "instrument"
+  }
+]
