@@ -1,0 +1,4 @@
+# CARP SEED 000001
+Run `python seed.py` with Python 3. No third-party dependencies or network required.
+Original prototype; no upstream code imported. A bounded constructor produces compiler generators, which produce compilers for declared arithmetic vocabularies. The compiler emits stack bytecode. The test compares execution with a direct interpreter and an independently written arithmetic fixture over 41 inputs, and checks rejection of a forbidden operation.
+Not a general compiler-generator compiler, self-hosting system, proof engine, or autonomous learner. The constructor and generator implementations are handwritten; their descriptions select capabilities rather than synthesize arbitrary implementations. No physical control. Next: declarative construction IR, emitted standalone descendants, independent verifier, source/license audit.
