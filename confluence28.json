@@ -1,0 +1,14 @@
+{
+  "schema": "carp.confluence/1",
+  "owner": "the-static-collective/GRAFT",
+  "commit": "6ff59aead0296081e1547d8107e4b6f06ea2381e",
+  "blob": "a8d74c3b236f1a53018a458b767ed0ac0120d243",
+  "path": "src/capability-gardener-027.mjs",
+  "selector": [
+    "observed",
+    "reachable_actions"
+  ],
+  "input": "normalized-response",
+  "output": "bounded-int-or-hold",
+  "authority": "none"
+}
