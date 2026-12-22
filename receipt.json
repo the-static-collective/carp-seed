@@ -1,0 +1,30 @@
+{
+  "language": {
+    "combine": "add",
+    "scale": "mul"
+  },
+  "bytecode": [
+    [
+      "arg",
+      null
+    ],
+    [
+      "const",
+      3
+    ],
+    [
+      "mul",
+      null
+    ],
+    [
+      "const",
+      2
+    ],
+    [
+      "add",
+      null
+    ]
+  ],
+  "checks": 41,
+  "status": "PASS"
+}
